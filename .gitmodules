@@ -1,0 +1,9 @@
+[submodule "book-service"]
+	path = book-service
+	url = git@github.com:ShehanNethsara/book-service.git
+[submodule "donate-service"]
+	path = donate-service
+	url = git@github.com:ShehanNethsara/donate-service.git
+[submodule "user-service"]
+	path = user-service
+	url = git@github.com:ShehanNethsara/user-service.git
